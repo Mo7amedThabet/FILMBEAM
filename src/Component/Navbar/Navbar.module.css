@@ -1,0 +1,11 @@
+.bg{ 
+    *{
+ background-color: rgb(9, 10, 39);
+    }
+
+    .form-control::placeholder {
+  color: white;
+  opacity: 1; /* مهم لو Bootstrap بيقلل opacity */
+}
+margin-bottom: 5px;
+}
